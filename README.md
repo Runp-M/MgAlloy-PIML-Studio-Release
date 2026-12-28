@@ -44,22 +44,51 @@ MgAlloy-PIML Studio is a desktop and web platform for mechanical property predic
 
 ## Screenshots
 
-![Explore the four design modules](assets/MgAlloy-Studio-4K.png)
-Open the interactive demo
+<p align="center">
+  <img src="./assets/MgAlloy-Studio-4K.png" width="100%" alt="MgAlloy-PIML Studio">
+</p>
+
+<p align="center">
+  <a href="https://mgalloy-piml-studio-yv39jtcpsvcanfegilhypx.streamlit.app/">
+    <strong>🚀 Open the Interactive Demo</strong>
+  </a>
+</p>
+
 <details>
-<summary>View all five screenshots</summary>
-The examples use Candidate #3 (T4 Balanced). Inverse design screens a separate candidate pool independently of the sidebar recipe.
-Recipe and strength–ductility map
-![Recipe and strength–ductility map](assets/studio.jpg)
-Predicted properties and domain warning
-![Predicted properties and domain warning](assets/prediction.jpg)
-Synergy and thermal safety
-![Synergy and thermal safety](assets/thermal.jpg)
-Inverse design and Pareto front
-![Inverse design and Pareto front](assets/screening.jpg)
-SHAP contributions to predicted UTS
-![SHAP contributions to predicted UTS](assets/feature-effects.jpg)
-</details>
+<summary><strong>View all five screenshots</strong></summary>
+
+<br>
+
+<h3>01 · Studio Overview</h3>
+
+<img src="./assets/studio.jpg" width="100%">
+
+<br><br>
+
+<h3>02 · Forward Prediction</h3>
+
+<img src="./assets/prediction.jpg" width="100%">
+
+<br><br>
+
+<h3>03 · Synergy & Thermal Safety</h3>
+
+<img src="./assets/thermal.jpg" width="100%">
+
+<br><br>
+
+<h3>04 · Constrained Inverse Design</h3>
+
+<img src="./assets/screening.jpg" width="100%">
+
+<br><br>
+
+<h3>05 · Mechanism Interpretation (SHAP)</h3>
+
+<img src="./assets/feature-effects.jpg" width="100%">
+
+</details open>
+
 ---
 
 ## Code Availability & License
