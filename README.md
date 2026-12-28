@@ -8,7 +8,7 @@ MgAlloy-PIML Studio is a desktop and web platform for mechanical property predic
 
 ## Access & Download
 
-* **Windows Desktop Installer (.exe):** Download the latest installer from the [**Releases**](https://github.com/Runp-M/MgAlloy-PIML-Studio-Release/releases) page on the right.
+* **Windows Desktop Installer (.exe):** Download the latest installer from the [**Releases**](https://github.com/Runp-M/MgAlloy-PIML-Studio-Release/releases/latest) page on the right.
 * **Online Web Workstation:** Launch directly in your browser at `(https://mgalloy-piml-studio-yv39jtcpsvcanfegilhypx.streamlit.app/)`.
 * **Zenodo Archive (Optional):** `***`
 
