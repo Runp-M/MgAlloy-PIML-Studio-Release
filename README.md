@@ -1,2 +1,65 @@
-# MgAlloy-PIML-Studio-Release
-Windows installer and release page for MgAlloy-PIML Studio v1.0
+# MgAlloy-PIML Studio v1.0
+
+**Conformal Physics-Informed Machine Learning Workstation for Wrought Magnesium Alloys**
+
+MgAlloy-PIML Studio is a desktop and web platform for mechanical property prediction, thermodynamic safety auditing, and risk-aware inverse design of wrought magnesium alloys. It combines a 25xXGBoost and 15xHybrid surrogate ensemble, group-aware split conformal uncertainty quantification, and TCMG8 CALPHAD thermodynamics.
+
+---
+
+## Access & Download
+
+* **Windows Desktop Installer (.exe):** Download the latest installer from the [**Releases**](https://github.com/Runp-M/MgAlloy-PIML-Studio-Release/releases) page on the right.
+* **Online Web Workstation:** Launch directly in your browser at `[Insert Streamlit Web URL]`.
+* **Zenodo Archive (Optional):** `[Insert Zenodo DOI Link]`
+
+> **Note:** This repository hosts the public release installer, documentation, and license only. Source code is not published here (see **Code Availability** below).
+
+---
+
+## Core Modules
+
+| Module | Function |
+| :--- | :--- |
+| **Overview** | Displays the active alloy recipe in strength-ductility space against the calibrated wrought Mg literature corpus. |
+| **01 · Forward Prediction** | Predicts UTS, YS, elongation, and specific UTS with 80%/90% marginal and joint conformal floors, applicability domain (5-NN) checks, and CSV audit export. |
+| **02 · Synergy & Melting** | Evaluates the symbolic synergy descriptor ($\Phi_{\text{HT}}$), incipient-melting safety margins against equilibrium and Scheil solidus limits, adiabatic extrusion heating, and live TCMG8 phase diagnostics. |
+| **03 · Inverse Design** | Screens 5,000 applicability-domain-safe Mg-Gd-Y-Zn-Zr candidates under custom UTS, elongation, and Gd constraints, with `TC_Requests.csv` export. |
+| **04 · Mechanism (SHAP)** | Provides exact TreeSHAP feature attribution, metallurgical root-cause synthesis, one-variable What-If sensitivity sweeps, and thermally safe process route optimization. |
+
+---
+
+## System Requirements & Installation (Windows)
+
+* **Operating System:** Windows 10 or Windows 11 (64-bit)
+* **Runtime:** Standalone installer; no local Python environment is required.
+* **Optional Live CALPHAD Mode:** To enable the **Live TC-Python (TCMG8)** toggle inside the desktop application, a licensed local installation of **Thermo-Calc 2025b** with the **TCMG8** database is required. Without Thermo-Calc installed, the software automatically runs with the built-in TCMG8-trained IDW-KNN proxy.
+
+### Installation Steps
+
+1. Go to the [**Releases**](https://github.com/Runp-M/MgAlloy-PIML-Studio-Release/releases) page and download the `.exe` installer under **Assets**.
+2. Run the installer and follow the setup wizard.
+3. Launch **MgAlloy-PIML Studio** from the desktop shortcut or Start Menu.
+
+---
+
+## Screenshots
+
+*(Upload 1–2 screenshots to an `images/` folder in this repository and update the filenames below.)*
+
+![Overview](images/overview.png)
+
+---
+
+## Code Availability & License
+
+* **License:** Copyright (c) 2026 Runpeng Miao. All rights reserved. Distributed under the [Restricted Academic Research License](./LICENSE). This software is provided strictly for non-commercial academic research and peer review. Commercial use, redistribution, model extraction, or derivative works without written permission are prohibited.
+* **Source Code:** The underlying source code is available from the corresponding author upon reasonable academic request (`[Insert Your Academic Email]`).
+
+---
+
+## Citation
+
+If you use MgAlloy-PIML Studio in your research, please cite:
+
+```text
+[Insert Manuscript Authors, Title, Journal, Year, and DOI once available]
