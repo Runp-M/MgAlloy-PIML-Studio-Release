@@ -44,10 +44,22 @@ MgAlloy-PIML Studio is a desktop and web platform for mechanical property predic
 
 ## Screenshots
 
-*(Upload 1–2 screenshots to an `images/` folder in this repository and update the filenames below.)*
-
-![Overview](images/overview.png)
-
+![Explore the four design modules](assets/MgAlloy-Studio-4K.png)
+Open the interactive demo
+<details>
+<summary>View all five screenshots</summary>
+The examples use Candidate #3 (T4 Balanced). Inverse design screens a separate candidate pool independently of the sidebar recipe.
+Recipe and strength–ductility map
+![Recipe and strength–ductility map](assets/studio.jpg)
+Predicted properties and domain warning
+![Predicted properties and domain warning](assets/prediction.jpg)
+Synergy and thermal safety
+![Synergy and thermal safety](assets/thermal.jpg)
+Inverse design and Pareto front
+![Inverse design and Pareto front](assets/screening.jpg)
+SHAP contributions to predicted UTS
+![SHAP contributions to predicted UTS](assets/feature-effects.jpg)
+</details>
 ---
 
 ## Code Availability & License
