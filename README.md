@@ -9,8 +9,8 @@ MgAlloy-PIML Studio is a desktop and web platform for mechanical property predic
 ## Access & Download
 
 * **Windows Desktop Installer (.exe):** Download the latest installer from the [**Releases**](https://github.com/Runp-M/MgAlloy-PIML-Studio-Release/releases) page on the right.
-* **Online Web Workstation:** Launch directly in your browser at `[Insert Streamlit Web URL]`.
-* **Zenodo Archive (Optional):** `[Insert Zenodo DOI Link]`
+* **Online Web Workstation:** Launch directly in your browser at `(https://mgalloy-piml-studio-yv39jtcpsvcanfegilhypx.streamlit.app/)`.
+* **Zenodo Archive (Optional):** `***`
 
 > **Note:** This repository hosts the public release installer, documentation, and license only. Source code is not published here (see **Code Availability** below).
 
@@ -53,13 +53,15 @@ MgAlloy-PIML Studio is a desktop and web platform for mechanical property predic
 ## Code Availability & License
 
 * **License:** Copyright (c) 2026 Runpeng Miao. All rights reserved. Distributed under the [Restricted Academic Research License](./LICENSE). This software is provided strictly for non-commercial academic research and peer review. Commercial use, redistribution, model extraction, or derivative works without written permission are prohibited.
-* **Source Code:** The underlying source code is available from the corresponding author upon reasonable academic request (`[Insert Your Academic Email]`).
+* **Source Code:** The underlying source code is available from the corresponding author upon reasonable academic request (`miaorunpeng@tyust.edu.cn`).
 
 ---
+
+## Citation
 
 ## Citation
 
 If you use MgAlloy-PIML Studio in your research, please cite:
 
 ```text
-[Insert Manuscript Authors, Title, Journal, Year, and DOI once available]
+Runpeng Miao. et al. Conformal physics-informed machine learning for uncertainty-calibrated inverse design of wrought magnesium alloys.2026.
