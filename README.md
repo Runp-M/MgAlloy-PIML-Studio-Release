@@ -175,7 +175,7 @@ To quickly verify the software workflows demonstrated in the manuscript (Figs. 8
 If you use **MgAlloy-PIML Studio** in your research, please cite:
 
 ```text
-Miao, R., Yang, C., Liu, S., Zhang, X., Huo, D., Zhao, Z., Zhang, G., Bai, P. & Li, J.
+Miao, R., et al.
 Conformal physics-informed machine learning for inverse design of wrought magnesium alloys (2026).
 ```
 
