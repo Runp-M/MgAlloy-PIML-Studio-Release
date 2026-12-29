@@ -26,7 +26,7 @@
 
 ---
 
-## 3-Minute Quick-Start Walkthrough (For Peer Reviewers & Readers)
+## 3-Minute Quick-Start Walkthrough 
 
 To quickly verify the software workflows demonstrated in the manuscript (Figs. 8–9), open the [**Web Workstation**](https://mgalloy-piml-studio-yv39jtcpsvcanfegilhypx.streamlit.app/) or Windows app and follow these five steps:
 
