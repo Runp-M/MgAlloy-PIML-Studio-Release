@@ -111,7 +111,7 @@ To quickly verify the software workflows demonstrated in the manuscript (Figs. 8
 ## Screenshots
 
 <p align="center">
-  <img src="./assets/MgAlloy-Studio-4K.png" width="100%" alt="MgAlloy-PIML Studio Overview">
+  <img src="./assets/MgAlloy-Showcase.png" width="100%" alt="MgAlloy-PIML Studio — Physics-Informed Design of Wrought Magnesium Alloys">
 </p>
 
 <p align="center">
@@ -121,32 +121,43 @@ To quickly verify the software workflows demonstrated in the manuscript (Figs. 8
 </p>
 
 <details>
-<summary><strong>View all five module screenshots</strong></summary>
+<summary><strong>View all six screenshots</strong></summary>
 
 <br>
 
 <h3>01 · Studio Overview</h3>
-<img src="./assets/studio.jpg" width="100%" alt="Studio Overview">
+<p>Interactive alloy composition and processing inputs with real-time visualization of the selected alloy in strength–ductility space.</p>
+<img src="./assets/mg-overview.jpg" width="100%" alt="Studio Overview">
 
 <br><br>
 
-<h3>02 · Forward Prediction</h3>
-<img src="./assets/prediction.jpg" width="100%" alt="Forward Prediction">
+<h3>02 · Forward Property Prediction</h3>
+<p>Prediction of ultimate tensile strength, yield strength, elongation, and specific strength with uncertainty quantification and applicability-domain assessment.</p>
+<img src="./assets/mg-properties.jpg" width="100%" alt="Forward Property Prediction">
 
 <br><br>
 
-<h3>03 · Synergy &amp; Thermal Safety</h3>
-<img src="./assets/thermal.jpg" width="100%" alt="Synergy and Thermal Safety">
+<h3>03 · Synergy &amp; Thermal Safety Assessment</h3>
+<p>Evaluation of the strength–ductility synergy descriptor and thermal safety margins against estimated solidus temperatures.</p>
+<img src="./assets/mg-synergy.jpg" width="100%" alt="Synergy and Thermal Safety Assessment">
 
 <br><br>
 
 <h3>04 · Constrained Inverse Design</h3>
-<img src="./assets/screening.jpg" width="100%" alt="Constrained Inverse Design">
+<p>Multi-objective screening of alloy candidates under mechanical property, composition, and uncertainty constraints, with interactive Pareto-front visualization.</p>
+<img src="./assets/mg-design.jpg" width="100%" alt="Constrained Inverse Design and Pareto Front">
 
 <br><br>
 
 <h3>05 · Mechanism Interpretation (SHAP)</h3>
-<img src="./assets/feature-effects.jpg" width="100%" alt="Mechanism Interpretation">
+<p>TreeSHAP-based decomposition of individual predictions to quantify the contributions of composition, processing parameters, and physics-informed descriptors.</p>
+<img src="./assets/mg-shap.jpg" width="100%" alt="SHAP-Based Feature Attribution">
+
+<br><br>
+
+<h3>06 · What-If Sensitivity Analysis</h3>
+<p>Interactive parameter sweeps to investigate the sensitivity of predicted strength and ductility to variations in alloy composition and processing conditions.</p>
+<img src="./assets/mg-sensitivity.jpg" width="100%" alt="What-If Sensitivity Analysis">
 
 </details>
 
